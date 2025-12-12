@@ -1,0 +1,21 @@
+Business Name: Reebeit TechShield Services
+
+Short Description:
+Reebeit TechShield Services provides fast, affordable cybersecurity and tech support for homes and small businesses. Specialties: Wi-Fi hardening, malware removal, smart home security, PC optimization.
+
+Services:
+- Home Cybersecurity Setup - $75
+- PC Cleanup & Optimization - $50
+- Smart Home Security Setup - $120
+- Password Recovery - $40
+- Small Business Security Audit - $120
+
+Suggested Photos to Upload:
+- Logo (logo.png)
+- Brochure cover (brochure.pdf converted to image)
+- Flyer (flyer.pdf converted to image)
+- Team or workspace photo
+
+Suggested Posts:
+1) Introducing Reebeit - launch offer: Home Cybersecurity Setup $60 for first 20 customers.
+2) Quick tip: Change your router default password this week.

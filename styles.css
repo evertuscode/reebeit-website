@@ -1,0 +1,9 @@
+body{font-family:Arial;background:#f5f7fa;margin:0;padding:0;color:#222}
+.header{text-align:center;padding:20px}
+.logo{height:80px}
+.hero{text-align:center;padding:40px;background:#e8f0ff}
+.services, .downloads, .trust, .contact{padding:20px}
+.cta, .cta-secondary{padding:10px 20px;border-radius:5px;text-decoration:none}
+.cta{background:#0055ff;color:white}
+.cta-secondary{background:#ddd;color:#222}
+footer{text-align:center;padding:20px;font-size:14px}
